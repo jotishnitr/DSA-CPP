@@ -5,8 +5,8 @@
 [![Language](https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://cplusplus.com/)
 [![Sheet](https://img.shields.io/badge/Sheet-Striver%20A2Z-orange?style=for-the-badge)](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/)
 [![College](https://img.shields.io/badge/College-NIT%20Rourkela-blue?style=for-the-badge)](https://www.nitrkl.ac.in/)
-[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-98-brightgreen?style=for-the-badge)](#)
-[![Focus](https://img.shields.io/badge/Current%20Focus-Recursion-red?style=for-the-badge)](#Recursion)
+[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-112-brightgreen?style=for-the-badge)](#)
+[![Focus](https://img.shields.io/badge/Current%20Focus-Stack%20%26%20Queue-8A2BE2?style=for-the-badge)](#-stack--queue)
 
 <br/>
 
@@ -14,7 +14,7 @@
 
 **A documented DSA learning journey by a first-year CSE student at NIT Rourkela, targeting top product companies.**
 
-[📚 Jump to Arrays](#-arrays) • [🔍 Jump to Binary Search](#-binary-search) • [🔤 Jump to Strings](#-strings) • [🔗 Jump to Linked List](#-linked-list) • [🧠 Patterns Learned](#-patterns-mastered) • [🗺️ Roadmap](#%EF%B8%8F-learning-roadmap)
+[📚 Jump to Arrays](#-arrays) • [🔍 Jump to Binary Search](#-binary-search) • [🔤 Jump to Strings](#-strings) • [🔗 Jump to Linked List](#-linked-list) • [🧠 Jump to Recursion](#-recursion--backtracking) • [🧱 Jump to Stack & Queue](#-stack--queue) • [🧠 Patterns Learned](#-patterns-mastered) • [🗺️ Roadmap](#%EF%B8%8F-learning-roadmap)
 
 </div>
 
@@ -33,11 +33,11 @@ Build rock-solid DSA fundamentals following the **Striver A2Z Sheet** — solvin
 | Topic | Status | Problems Solved |
 |---|---|---|
 | Arrays | ✅ Complete | 33 / 33 |
-| Binary Search |  ✅ Complete | 30 / 30 |
-| Strings |  ✅ Complete | 13 / 13 |
+| Binary Search | ✅ Complete | 30 / 30 |
+| Strings | ✅ Complete | 13 / 13 |
 | Linked Lists | ✅ Complete | 22 / 22 |
-| Recursion & Backtracking | 🔄 In Progress | 0 |
-| Stack & Queue | ⏳ Upcoming | 0 |
+| Recursion & Backtracking | ✅ Complete | 6 / 6 |
+| Stack & Queue | ✅ Complete | 8 / 8 |
 | Trees | ⏳ Upcoming | 0 |
 | Graphs | ⏳ Upcoming | 0 |
 | Dynamic Programming | ⏳ Upcoming | 0 |
@@ -232,6 +232,45 @@ Build rock-solid DSA fundamentals following the **Striver A2Z Sheet** — solvin
 
 ---
 
+## 🧠 Recursion & Backtracking
+
+> **6 Problems** · Building intuition for recursion, divide-and-conquer, and combinatorial generation
+
+| # | Problem | Solution | LeetCode | GFG | Difficulty | Key Pattern |
+|---|---|---|---|---|---|---|
+| 01 | Binary Strings Without Consecutive 1s | [📄 Code](Recursion/binary_strings_without_consecutive_1's.cpp) | — | — | Medium | DP / State Transition |
+| 02 | Count Good Numbers | [📄 Code](Recursion/count_good_numbers.cpp) | [🔗 LC 1922](https://leetcode.com/problems/count-good-numbers/) | — | Medium | Fast Exponentiation + Modular Math |
+| 03 | Generate Parentheses | [📄 Code](Recursion/generate_parenthesis.cpp) | [🔗 LC 22](https://leetcode.com/problems/generate-parentheses/) | — | Medium | Backtracking |
+| 04 | Power | [📄 Code](Recursion/power.cpp) | [🔗 LC 50](https://leetcode.com/problems/powx-n/) | — | Medium | Fast Exponentiation |
+| 05 | Reverse Stack | [📄 Code](Recursion/reverse_stack.cpp) | — | — | Medium | Recursion + Temporary Stack |
+| 06 | Sort Stack | [📄 Code](Recursion/sort_stack.cpp) | — | — | Medium | Recursion + Insert at Correct Position |
+
+---
+
+## 🧱 Stack & Queue
+
+> **8 Problems** · Data-structure implementations and expression processing
+
+### 🟢 Easy
+
+| # | Problem | Solution | LeetCode | GFG | Difficulty | Key Pattern |
+|---|---|---|---|---|---|---|
+| 01 | Valid Parentheses | [📄 Code](stack & queue/valid_parenthesis.cpp) | [🔗 LC 20](https://leetcode.com/problems/valid-parentheses/) | — | Easy | Stack Matching |
+| 02 | Implementation of Stack using Array | [📄 Code](stack & queue/implementation_of_stack_using_array.cpp) | — | [🔗 GFG](https://www.geeksforgeeks.org/stack-data-structure-introduction-program/) | Easy | Array-based Stack |
+| 03 | Implementation of Queue using Linked List | [📄 Code](stack & queue/implementation_of_queue_using_linkedList.cpp) | — | [🔗 GFG](https://www.geeksforgeeks.org/queue-linked-list-implementation/) | Easy | Linked Queue |
+
+### 🟡 Medium
+
+| # | Problem | Solution | LeetCode | GFG | Difficulty | Key Pattern |
+|---|---|---|---|---|---|---|
+| 04 | Design Circular Queue | [📄 Code](stack & queue/design_circular_queue.cpp) | [🔗 LC 622](https://leetcode.com/problems/design-circular-queue/) | — | Medium | Circular Buffer |
+| 05 | Implementation of Stack using Linked List | [📄 Code](stack & queue/implementation_of_stack_using_linkedList.cpp) | — | [🔗 GFG](https://www.geeksforgeeks.org/implement-stack-using-linked-list/) | Medium | Linked Stack |
+| 06 | Implementation of Stack using Queue | [📄 Code](stack & queue/implementation_of_stack_using_queue.cpp) | — | [🔗 GFG](https://www.geeksforgeeks.org/implement-stack-using-queue/) | Medium | Queue Simulation |
+| 07 | Implementation of Queue using Stack | [📄 Code](stack & queue/implementation_of_queue_using_stack.cpp) | — | [🔗 GFG](https://www.geeksforgeeks.org/implement-queue-using-stack/) | Medium | Stack Simulation |
+| 08 | Infix to Postfix Conversion | [📄 Code](stack & queue/infix_to_postfix_convertion.cpp) | — | [🔗 GFG](https://www.geeksforgeeks.org/stack-set-2-infix-to-postfix/) | Medium | Operator Precedence + Stack |
+
+---
+
 ## 🧠 Patterns Mastered
 
 <details>
@@ -350,18 +389,18 @@ Each file contains:
 ## 🗺️ Learning Roadmap
 
 ```
-✅ Phase 1 — Arrays          (33 problems) — COMPLETE
-🔄 Phase 2 — Binary Search   (30 problems) — COMPLETE
-⏳ Phase 3 — Strings          (13 problems) - COMPLETE
-✅ Phase 4 — Linked Lists     (22 problems)   — COMPLETE
-🔄 Phase 5 — Recursion        (20+ problems)  — IN PROGRESS
-⏳ Phase 6 — Stack & Queue    (20+ problems)
-⏳ Phase 7 — Greedy           (15+ problems)
-⏳ Phase 8 — Binary Trees     (30+ problems)
-⏳ Phase 9 — BST              (20+ problems)
-⏳ Phase 10 — Heaps           (15+ problems)
-⏳ Phase 11 — Graphs          (40+ problems)
-⏳ Phase 12 — Dynamic Prog.   (50+ problems)
+✅ Phase 1 — Arrays          (33 problems)  — COMPLETE
+✅ Phase 2 — Binary Search   (30 problems)  — COMPLETE
+✅ Phase 3 — Strings         (13 problems)  — COMPLETE
+✅ Phase 4 — Linked Lists    (22 problems)  — COMPLETE
+✅ Phase 5 — Recursion       (6 problems)   — COMPLETE
+✅ Phase 6 — Stack & Queue   (8 problems)   — COMPLETE
+⏳ Phase 7 — Greedy          (15+ problems)
+⏳ Phase 8 — Binary Trees    (30+ problems)
+⏳ Phase 9 — BST             (20+ problems)
+⏳ Phase 10 — Heaps          (15+ problems)
+⏳ Phase 11 — Graphs         (40+ problems)
+⏳ Phase 12 — Dynamic Prog.  (50+ problems)
 ```
 
 ---
