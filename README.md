@@ -30,17 +30,17 @@ Build rock-solid DSA fundamentals following the **Striver A2Z Sheet** — solvin
 
 ## 📊 Progress Tracker
 
-| Topic                    | Status      | Problems Solved |
-| ------------------------ | ----------- | --------------- |
-| Arrays                   | ✅ Complete | 33 / 33         |
-| Binary Search            | ✅ Complete | 30 / 30         |
-| Strings                  | ✅ Complete | 13 / 13         |
-| Linked Lists             | ✅ Complete | 22 / 22         |
+| Topic                    | Status         | Problems Solved |
+| ------------------------ | -------------- | --------------- |
+| Arrays                   | ✅ Complete    | 33 / 33         |
+| Binary Search            | ✅ Complete    | 30 / 30         |
+| Strings                  | ✅ Complete    | 13 / 13         |
+| Linked Lists             | ✅ Complete    | 22 / 22         |
 | Recursion & Backtracking | 🔄 In Progress | 0 / 20          |
 | Stack & Queue            | 🔄 In Progress | 0 / 20          |
-| Trees                    | ⏳ Upcoming | 0               |
-| Graphs                   | ⏳ Upcoming | 0               |
-| Dynamic Programming      | ⏳ Upcoming | 0               |
+| Trees                    | ⏳ Upcoming    | 0               |
+| Graphs                   | ⏳ Upcoming    | 0               |
+| Dynamic Programming      | ⏳ Upcoming    | 0               |
 
 ---
 
@@ -236,14 +236,14 @@ _More problems being added regularly..._
 
 > **20 Problems** · Building intuition for recursion, divide-and-conquer, and combinatorial generation
 
-| #   | Problem                               | Solution                                                        | LeetCode                                                        | GFG | Difficulty | Key Pattern                            |
-| --- | ------------------------------------- | --------------------------------------------------------------- | --------------------------------------------------------------- | --- | ---------- | -------------------------------------- |
+| #   | Problem                               | Solution                                                          | LeetCode                                                        | GFG | Difficulty | Key Pattern                            |
+| --- | ------------------------------------- | ----------------------------------------------------------------- | --------------------------------------------------------------- | --- | ---------- | -------------------------------------- |
 | 01  | Binary Strings Without Consecutive 1s | [📄 Code](Recursion/binary_strings_without_consecutive_1%27s.cpp) | —                                                               | —   | Medium     | DP / State Transition                  |
-| 02  | Count Good Numbers                    | [📄 Code](Recursion/count_good_numbers.cpp)                     | [🔗 LC 1922](https://leetcode.com/problems/count-good-numbers/) | —   | Medium     | Fast Exponentiation + Modular Math     |
-| 03  | Generate Parentheses                  | [📄 Code](Recursion/generate_parenthesis.cpp)                   | [🔗 LC 22](https://leetcode.com/problems/generate-parentheses/) | —   | Medium     | Backtracking                           |
-| 04  | Power                                 | [📄 Code](Recursion/power.cpp)                                  | [🔗 LC 50](https://leetcode.com/problems/powx-n/)               | —   | Medium     | Fast Exponentiation                    |
-| 05  | Reverse Stack                         | [📄 Code](Recursion/reverse_stack.cpp)                          | —                                                               | —   | Medium     | Recursion + Temporary Stack            |
-| 06  | Sort Stack                            | [📄 Code](Recursion/sort_stack.cpp)                             | —                                                               | —   | Medium     | Recursion + Insert at Correct Position |
+| 02  | Count Good Numbers                    | [📄 Code](Recursion/count_good_numbers.cpp)                       | [🔗 LC 1922](https://leetcode.com/problems/count-good-numbers/) | —   | Medium     | Fast Exponentiation + Modular Math     |
+| 03  | Generate Parentheses                  | [📄 Code](Recursion/generate_parenthesis.cpp)                     | [🔗 LC 22](https://leetcode.com/problems/generate-parentheses/) | —   | Medium     | Backtracking                           |
+| 04  | Power                                 | [📄 Code](Recursion/power.cpp)                                    | [🔗 LC 50](https://leetcode.com/problems/powx-n/)               | —   | Medium     | Fast Exponentiation                    |
+| 05  | Reverse Stack                         | [📄 Code](Recursion/reverse_stack.cpp)                            | —                                                               | —   | Medium     | Recursion + Temporary Stack            |
+| 06  | Sort Stack                            | [📄 Code](Recursion/sort_stack.cpp)                               | —                                                               | —   | Medium     | Recursion + Insert at Correct Position |
 
 ---
 
@@ -253,16 +253,16 @@ _More problems being added regularly..._
 
 ### 🟢 Easy
 
-| #   | Problem                                   | Solution                                                              | LeetCode                                                     | GFG                                                                                | Difficulty | Key Pattern       |
-| --- | ----------------------------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------ | ---------------------------------------------------------------------------------- | ---------- | ----------------- |
+| #   | Problem                                   | Solution                                                                    | LeetCode                                                     | GFG                                                                                | Difficulty | Key Pattern       |
+| --- | ----------------------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------ | ---------------------------------------------------------------------------------- | ---------- | ----------------- |
 | 01  | Valid Parentheses                         | [📄 Code](stack%20%26%20queue/valid_parenthesis.cpp)                        | [🔗 LC 20](https://leetcode.com/problems/valid-parentheses/) | —                                                                                  | Easy       | Stack Matching    |
 | 02  | Implementation of Stack using Array       | [📄 Code](stack%20%26%20queue/implementation_of_stack_using_array.cpp)      | —                                                            | [🔗 GFG](https://www.geeksforgeeks.org/stack-data-structure-introduction-program/) | Easy       | Array-based Stack |
 | 03  | Implementation of Queue using Linked List | [📄 Code](stack%20%26%20queue/implementation_of_queue_using_linkedList.cpp) | —                                                            | [🔗 GFG](https://www.geeksforgeeks.org/queue-linked-list-implementation/)          | Easy       | Linked Queue      |
 
 ### 🟡 Medium
 
-| #   | Problem                                   | Solution                                                              | LeetCode                                                          | GFG                                                                        | Difficulty | Key Pattern                 |
-| --- | ----------------------------------------- | --------------------------------------------------------------------- | ----------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------- | --------------------------- |
+| #   | Problem                                   | Solution                                                                    | LeetCode                                                          | GFG                                                                        | Difficulty | Key Pattern                 |
+| --- | ----------------------------------------- | --------------------------------------------------------------------------- | ----------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------- | --------------------------- |
 | 04  | Design Circular Queue                     | [📄 Code](stack%20%26%20queue/design_circular_queue.cpp)                    | [🔗 LC 622](https://leetcode.com/problems/design-circular-queue/) | —                                                                          | Medium     | Circular Buffer             |
 | 05  | Implementation of Stack using Linked List | [📄 Code](stack%20%26%20queue/implementation_of_stack_using_linkedList.cpp) | —                                                                 | [🔗 GFG](https://www.geeksforgeeks.org/implement-stack-using-linked-list/) | Medium     | Linked Stack                |
 | 06  | Implementation of Stack using Queue       | [📄 Code](stack%20%26%20queue/implementation_of_stack_using_queue.cpp)      | —                                                                 | [🔗 GFG](https://www.geeksforgeeks.org/implement-stack-using-queue/)       | Medium     | Queue Simulation            |
