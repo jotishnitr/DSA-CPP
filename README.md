@@ -5,8 +5,8 @@
 [![Language](https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://cplusplus.com/)
 [![Sheet](https://img.shields.io/badge/Sheet-Striver%20A2Z-orange?style=for-the-badge)](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/)
 [![College](https://img.shields.io/badge/College-NIT%20Rourkela-blue?style=for-the-badge)](https://www.nitrkl.ac.in/)
-[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-112-brightgreen?style=for-the-badge)](#)
-[![Focus](https://img.shields.io/badge/Current%20Focus-Stack%20%26%20Queue-8A2BE2?style=for-the-badge)](#-stack--queue)
+[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-141-brightgreen?style=for-the-badge)](#)
+[![Focus](https://img.shields.io/badge/Current%20Focus-Binary%20Trees-8A2BE2?style=for-the-badge)](#-binary-trees)
 
 <br/>
 
@@ -14,7 +14,7 @@
 
 **A documented DSA learning journey by a first-year CSE student at NIT Rourkela, targeting top product companies.**
 
-[📚 Jump to Arrays](#-arrays) • [🔍 Jump to Binary Search](#-binary-search) • [🔤 Jump to Strings](#-strings) • [🔗 Jump to Linked List](#-linked-list) • [🧠 Jump to Recursion](#-recursion--backtracking) • [🧱 Jump to Stack & Queue](#-stack--queue) • [🧠 Patterns Learned](#-patterns-mastered) • [🗺️ Roadmap](#%EF%B8%8F-learning-roadmap)
+[📚 Jump to Arrays](#-arrays) • [🔍 Jump to Binary Search](#-binary-search) • [🔤 Jump to Strings](#-strings) • [🔗 Jump to Linked List](#-linked-list) • [🧠 Jump to Recursion](#-recursion--backtracking) • [🧱 Jump to Stack & Queue](#-stack--queue) • [🌳 Jump to Binary Trees](#-binary-trees) • [🧠 Patterns Learned](#-patterns-mastered) • [🗺️ Roadmap](#%EF%B8%8F-learning-roadmap)
 
 </div>
 
@@ -36,9 +36,9 @@ Build rock-solid DSA fundamentals following the **Striver A2Z Sheet** — solvin
 | Binary Search            | ✅ Complete    | 30 / 30         |
 | Strings                  | ✅ Complete    | 13 / 13         |
 | Linked Lists             | ✅ Complete    | 22 / 22         |
-| Recursion & Backtracking | 🔄 In Progress | 0 / 20          |
-| Stack & Queue            | 🔄 In Progress | 0 / 20          |
-| Trees                    | ⏳ Upcoming    | 0               |
+| Recursion & Backtracking | 🔄 In Progress | 6 / 20          |
+| Stack & Queue            | 🔄 In Progress | 8 / 20          |
+| Binary Trees             | 🔄 In Progress | 29 / 30         |
 | Graphs                   | ⏳ Upcoming    | 0               |
 | Dynamic Programming      | ⏳ Upcoming    | 0               |
 
@@ -271,6 +271,44 @@ _More problems being added regularly..._
 
 ---
 
+## 🌳 Binary Trees
+
+> **29 Problems** · Traversals, views, construction, height/depth, and Morris traversal
+
+| #   | Problem                                      | Solution                                                                    | LeetCode                                                                                              | GFG                                                                                               | Difficulty | Key Pattern                             |
+| --- | -------------------------------------------- | --------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ---------- | --------------------------------------- |
+| 01  | Preorder Traversal                           | [📄 Code](binary_trees/preorder_traversal.cpp)                              | [🔗 LC 144](https://leetcode.com/problems/binary-tree-preorder-traversal/)                            | —                                                                                                 | Easy       | Recursive / Iterative DFS               |
+| 02  | Inorder Traversal                            | [📄 Code](binary_trees/inorder_traversal.cpp)                               | [🔗 LC 94](https://leetcode.com/problems/binary-tree-inorder-traversal/)                              | —                                                                                                 | Easy       | Recursive / Stack DFS                   |
+| 03  | Postorder Traversal                          | [📄 Code](binary_trees/postorder_traversal.cpp)                             | [🔗 LC 145](https://leetcode.com/problems/binary-tree-postorder-traversal/)                           | —                                                                                                 | Easy       | Recursive / Stack DFS                   |
+| 04  | Preorder + Inorder + Postorder in One Pass  | [📄 Code](binary_trees/preorder_inorder_postorder_in_one_traversal.cpp)     | —                                                                                                     | —                                                                                                 | Medium     | Iterative Multi-Traversal               |
+| 05  | Level Order Traversal                        | [📄 Code](binary_trees/level_order_traversal.cpp)                           | [🔗 LC 102](https://leetcode.com/problems/binary-tree-level-order-traversal/)                         | —                                                                                                 | Medium     | BFS / Queue                             |
+| 06  | Zigzag Level Order Traversal                 | [📄 Code](binary_trees/zig_zag.cpp)                                         | [🔗 LC 103](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/)                  | —                                                                                                 | Medium     | BFS + Direction Toggle                  |
+| 07  | Maximum Depth of Binary Tree                 | [📄 Code](binary_trees/maximum_depth_of_binary_tree.cpp)                    | [🔗 LC 104](https://leetcode.com/problems/maximum-depth-of-binary-tree/)                              | —                                                                                                 | Easy       | DFS / Height                            |
+| 08  | Balanced Binary Tree                         | [📄 Code](binary_trees/balanced_tree.cpp)                                   | [🔗 LC 110](https://leetcode.com/problems/balanced-binary-tree/)                                      | —                                                                                                 | Easy       | Bottom-Up Height Check                  |
+| 09  | Diameter of Binary Tree                      | [📄 Code](binary_trees/diameter_of_binary_tree.cpp)                        | [🔗 LC 543](https://leetcode.com/problems/diameter-of-binary-tree/)                                   | —                                                                                                 | Easy       | DFS / Height with Maximum               |
+| 10  | Maximum Width of Binary Tree                 | [📄 Code](binary_trees/maximum_width_of_binary_tree.cpp)                    | [🔗 LC 662](https://leetcode.com/problems/maximum-width-of-binary-tree/)                              | —                                                                                                 | Medium     | BFS + Position Indexing                 |
+| 11  | Count Complete Tree Nodes                    | [📄 Code](binary_trees/count_total_nodes_in_binary_tree.cpp)               | [🔗 LC 222](https://leetcode.com/problems/count-complete-tree-nodes/)                                 | —                                                                                                 | Easy       | Complete Tree Height                    |
+| 12  | Same Tree                                    | [📄 Code](binary_trees/same_tree.cpp)                                       | [🔗 LC 100](https://leetcode.com/problems/same-tree/)                                                 | —                                                                                                 | Easy       | Parallel DFS                            |
+| 13  | Symmetric Tree                               | [📄 Code](binary_trees/symmetric_tree.cpp)                                  | [🔗 LC 101](https://leetcode.com/problems/symmetric-tree/)                                            | —                                                                                                 | Easy       | Mirror Traversal                        |
+| 14  | Binary Tree Paths                            | [📄 Code](binary_trees/binary_tree_paths.cpp)                               | [🔗 LC 257](https://leetcode.com/problems/binary-tree-paths/)                                         | —                                                                                                 | Easy       | DFS + Path Tracking                     |
+| 15  | Lowest Common Ancestor                       | [📄 Code](binary_trees/lowest_common_ancestor.cpp)                          | [🔗 LC 236](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/)                    | —                                                                                                 | Medium     | Recursive Postorder                     |
+| 16  | Children Sum Property                        | [📄 Code](binary_trees/children_sum_property.cpp)                           | —                                                                                                     | [🔗 GFG](https://www.geeksforgeeks.org/problems/children-sum-parent/1)                            | Medium     | DFS + Incremental Adjustment            |
+| 17  | Top View of Binary Tree                      | [📄 Code](binary_trees/top_view_of_binary_tree.cpp)                        | —                                                                                                     | [🔗 GFG](https://www.geeksforgeeks.org/problems/top-view-of-binary-tree/1)                        | Medium     | BFS / Horizontal Distance               |
+| 18  | Bottom View of Binary Tree                   | [📄 Code](binary_trees/bottom_view_of_binary_tree.cpp)                     | —                                                                                                     | [🔗 GFG](https://www.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1)                     | Medium     | BFS / Last Node per Column              |
+| 19  | Right Side View                              | [📄 Code](binary_trees/right_view_of_binary_tree.cpp)                      | [🔗 LC 199](https://leetcode.com/problems/binary-tree-right-side-view/)                                | —                                                                                                 | Medium     | BFS / Rightmost Node                    |
+| 20  | Boundary Traversal                           | [📄 Code](binary_trees/boundary_traversal.cpp)                             | —                                                                                                     | [🔗 GFG](https://www.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1)              | Medium     | Left + Leaves + Reverse Right           |
+| 21  | Vertical Order Traversal                     | [📄 Code](binary_trees/vertical_order_traversal.cpp)                       | [🔗 LC 987](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/)                 | —                                                                                                 | Hard       | Map Column + Row + Sorting              |
+| 22  | All Nodes Distance K                         | [📄 Code](binary_trees/all_nodes_distance_k_in_binary_tree.cpp)            | [🔗 LC 863](https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree/)                        | —                                                                                                 | Medium     | Parent Map + Multi-Direction BFS        |
+| 23  | Amount of Time for Binary Tree to Be Infected | [📄 Code](binary_trees/amout_of_time_for_binary_tree_infection.cpp)        | [🔗 LC 2385](https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected/)            | —                                                                                                 | Medium     | Target-to-Root + BFS                    |
+| 24  | Construct Tree from Preorder and Inorder     | [📄 Code](binary_trees/construct_binary_tree_from_preorder_inorder.cpp)    | [🔗 LC 105](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | —                                                                                                 | Medium     | Divide & Conquer / HashMap              |
+| 25  | Construct Tree from Postorder and Inorder    | [📄 Code](binary_trees/construct_binary_tree_from_postorder_inorder.cpp)   | [🔗 LC 106](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | —                                                                                                 | Medium     | Divide & Conquer / HashMap              |
+| 26  | Flatten Binary Tree to Linked List           | [📄 Code](binary_trees/flatten_binary_tree_to_linked_list.cpp)              | [🔗 LC 114](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/)                        | —                                                                                                 | Medium     | In-Place Previous-Link Connection       |
+| 27  | Serialize and Deserialize Binary Tree        | [📄 Code](binary_trees/serialize_and_deserialize_binary_tree.cpp)           | [🔗 LC 297](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)                     | —                                                                                                 | Hard       | Preorder + Null Markers                 |
+| 28  | Morris Inorder Traversal                     | [📄 Code](binary_trees/morris_traversal_inorder.cpp)                        | —                                                                                                     | [🔗 GFG](https://www.geeksforgeeks.org/problems/inorder-traversal/1)                              | Medium     | Threaded Binary Tree / O(1) Space       |
+| 29  | Morris Preorder Traversal                    | [📄 Code](binary_trees/morris_traversal_preorder.cpp)                       | —                                                                                                     | [🔗 GFG](https://www.geeksforgeeks.org/problems/preorder-traversal/1)                             | Medium     | Threaded Binary Tree / O(1) Space       |
+
+---
+
 ## 🧠 Patterns Mastered
 
 <details>
@@ -365,6 +403,24 @@ _More problems being added regularly..._
 
 </details>
 
+<details>
+<summary><b>📌 Binary Trees (Click to expand)</b></summary>
+
+| Pattern                         | Problems Using It                                      |
+| ------------------------------- | ------------------------------------------------------ |
+| Recursive DFS                   | Traversals, Maximum Depth, Diameter, Same Tree         |
+| Iterative Stack DFS             | Traversals, Morris Traversals                          |
+| BFS / Level Order               | Level Order, Zigzag, Width, Views                     |
+| Height + Diameter Tracking      | Balanced Tree, Diameter of Binary Tree                 |
+| Boundary Traversal              | Left Boundary, Leaves, Reverse Right Boundary         |
+| Horizontal Distance             | Top View, Bottom View                                  |
+| Parent Map + Multi-Source BFS   | Distance K, Binary Tree Infection                      |
+| Divide & Conquer + HashMap      | Preorder/Inorder and Postorder/Inorder Construction    |
+| In-Place Pointer Rewiring       | Flatten Binary Tree, Morris Traversal                  |
+| Preorder + Null Serialization   | Serialize and Deserialize Binary Tree                  |
+
+</details>
+
 ---
 
 ## 🛠️ Problem-Solving Approach
@@ -397,7 +453,7 @@ Each file contains:
 🔄 Phase 5 — Recursion       (20 problems)  — IN PROGRESS
 🔄 Phase 6 — Stack & Queue   (20 problems)  — IN PROGRESS
 ⏳ Phase 7 — Greedy          (15+ problems)
-⏳ Phase 8 — Binary Trees    (30+ problems)
+🔄 Phase 8 — Binary Trees    (30 problems)  — IN PROGRESS
 ⏳ Phase 9 — BST             (20+ problems)
 ⏳ Phase 10 — Heaps          (15+ problems)
 ⏳ Phase 11 — Graphs         (40+ problems)
@@ -420,7 +476,7 @@ Each file contains:
 
 ## 💡 Tips for Fellow DSA Learners
 
-> These are lessons learned from solving these 33 problems.
+> These are lessons learned while solving 141 problems across multiple DSA topics.
 
 1. **Never skip Brute Force.** It builds intuition. Jumping to optimal directly without understanding brute force is a trap.
 
