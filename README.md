@@ -5,8 +5,8 @@
 [![Language](https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://cplusplus.com/)
 [![Sheet](https://img.shields.io/badge/Sheet-Striver%20A2Z-orange?style=for-the-badge)](https://takeuforward.org/strivers-a2z-dsa-course/strivers-a2z-dsa-course-sheet-2/)
 [![College](https://img.shields.io/badge/College-NIT%20Rourkela-blue?style=for-the-badge)](https://www.nitrkl.ac.in/)
-[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-141-brightgreen?style=for-the-badge)](#)
-[![Focus](https://img.shields.io/badge/Current%20Focus-Binary%20Trees-8A2BE2?style=for-the-badge)](#-binary-trees)
+[![Problems Solved](https://img.shields.io/badge/Problems%20Solved-161-brightgreen?style=for-the-badge)](#)
+[![Focus](https://img.shields.io/badge/Current%20Focus-Binary%20Search%20Trees-8A2BE2?style=for-the-badge)](#%EF%B8%8F-learning-roadmap)
 
 <br/>
 
@@ -37,8 +37,9 @@ Build rock-solid DSA fundamentals following the **Striver A2Z Sheet** — solvin
 | Strings                  | ✅ Complete    | 13 / 13         |
 | Linked Lists             | ✅ Complete    | 22 / 22         |
 | Recursion & Backtracking | 🔄 In Progress | 6 / 20          |
-| Stack & Queue            | 🔄 In Progress | 8 / 20          |
-| Binary Trees             | 🔄 In Progress | 29 / 30         |
+| Stack & Queue            | ✅ Complete    | 28 / 28         |
+| Binary Trees             | ✅ Complete    | 29 / 29         |
+| Binary Search Trees      | 🔄 In Progress | 0 / 20          |
 | Graphs                   | ⏳ Upcoming    | 0               |
 | Dynamic Programming      | ⏳ Upcoming    | 0               |
 
@@ -249,25 +250,38 @@ _More problems being added regularly..._
 
 ## 🧱 Stack & Queue
 
-> **20 Problems** · Data-structure implementations and expression processing
+> **28 Problems** · Stack/queue implementations, monotonic stacks, expressions, and design problems
 
-### 🟢 Easy
-
-| #   | Problem                                   | Solution                                                                    | LeetCode                                                     | GFG                                                                                | Difficulty | Key Pattern       |
-| --- | ----------------------------------------- | --------------------------------------------------------------------------- | ------------------------------------------------------------ | ---------------------------------------------------------------------------------- | ---------- | ----------------- |
-| 01  | Valid Parentheses                         | [📄 Code](stack%20%26%20queue/valid_parenthesis.cpp)                        | [🔗 LC 20](https://leetcode.com/problems/valid-parentheses/) | —                                                                                  | Easy       | Stack Matching    |
-| 02  | Implementation of Stack using Array       | [📄 Code](stack%20%26%20queue/implementation_of_stack_using_array.cpp)      | —                                                            | [🔗 GFG](https://www.geeksforgeeks.org/stack-data-structure-introduction-program/) | Easy       | Array-based Stack |
-| 03  | Implementation of Queue using Linked List | [📄 Code](stack%20%26%20queue/implementation_of_queue_using_linkedList.cpp) | —                                                            | [🔗 GFG](https://www.geeksforgeeks.org/queue-linked-list-implementation/)          | Easy       | Linked Queue      |
-
-### 🟡 Medium
-
-| #   | Problem                                   | Solution                                                                    | LeetCode                                                          | GFG                                                                        | Difficulty | Key Pattern                 |
-| --- | ----------------------------------------- | --------------------------------------------------------------------------- | ----------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------- | --------------------------- |
-| 04  | Design Circular Queue                     | [📄 Code](stack%20%26%20queue/design_circular_queue.cpp)                    | [🔗 LC 622](https://leetcode.com/problems/design-circular-queue/) | —                                                                          | Medium     | Circular Buffer             |
-| 05  | Implementation of Stack using Linked List | [📄 Code](stack%20%26%20queue/implementation_of_stack_using_linkedList.cpp) | —                                                                 | [🔗 GFG](https://www.geeksforgeeks.org/implement-stack-using-linked-list/) | Medium     | Linked Stack                |
-| 06  | Implementation of Stack using Queue       | [📄 Code](stack%20%26%20queue/implementation_of_stack_using_queue.cpp)      | —                                                                 | [🔗 GFG](https://www.geeksforgeeks.org/implement-stack-using-queue/)       | Medium     | Queue Simulation            |
-| 07  | Implementation of Queue using Stack       | [📄 Code](stack%20%26%20queue/implementation_of_queue_using_stack.cpp)      | —                                                                 | [🔗 GFG](https://www.geeksforgeeks.org/implement-queue-using-stack/)       | Medium     | Stack Simulation            |
-| 08  | Infix to Postfix Conversion               | [📄 Code](stack%20%26%20queue/infix_to_postfix_convertion.cpp)              | —                                                                 | [🔗 GFG](https://www.geeksforgeeks.org/stack-set-2-infix-to-postfix/)      | Medium     | Operator Precedence + Stack |
+| #   | Problem                                   | Solution                                                                       | LeetCode                                                                                  | GFG                                                                                               | Difficulty | Key Pattern                         |
+| --- | ----------------------------------------- | ------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- | ---------- | ----------------------------------- |
+| 01  | Valid Parentheses                         | [📄 Code](stack%20%26%20queue/valid_parenthesis.cpp)                           | [🔗 LC 20](https://leetcode.com/problems/valid-parentheses/)                             | —                                                                                                 | Easy       | Stack Matching                      |
+| 02  | Implementation of Stack using Array       | [📄 Code](stack%20%26%20queue/implementation_of_stack_using_array.cpp)         | [🔗 LC 1381](https://leetcode.com/problems/design-a-stack-with-increment-operation/)    | —                                                                                                 | Easy       | Array-based Stack                   |
+| 03  | Implementation of Queue using Linked List | [📄 Code](stack%20%26%20queue/implementation_of_queue_using_linkedList.cpp)    | —                                                                                         | [🔗 GFG](https://www.geeksforgeeks.org/queue-linked-list-implementation/)                        | Easy       | Linked Queue                        |
+| 04  | Design Circular Queue                     | [📄 Code](stack%20%26%20queue/design_circular_queue.cpp)                       | [🔗 LC 622](https://leetcode.com/problems/design-circular-queue/)                         | —                                                                                                 | Medium     | Circular Buffer                     |
+| 05  | Implementation of Stack using Linked List | [📄 Code](stack%20%26%20queue/implementation_of_stack_using_linkedList.cpp)    | —                                                                                         | [🔗 GFG](https://www.geeksforgeeks.org/stack-data-structure-introduction-program/)               | Medium     | Linked Stack                        |
+| 06  | Implementation of Stack using Queue       | [📄 Code](stack%20%26%20queue/implementation_of_stack_using_queue.cpp)         | [🔗 LC 225](https://leetcode.com/problems/implement-stack-using-queues/)                 | —                                                                                                 | Easy       | Queue Simulation                    |
+| 07  | Implementation of Queue using Stack       | [📄 Code](stack%20%26%20queue/implementation_of_queue_using_stack.cpp)         | [🔗 LC 232](https://leetcode.com/problems/implement-queue-using-stacks/)                 | —                                                                                                 | Easy       | Stack Simulation                    |
+| 08  | Infix to Postfix Conversion               | [📄 Code](stack%20%26%20queue/infix_to_postfix_convertion.cpp)                 | —                                                                                         | [🔗 GFG](https://www.geeksforgeeks.org/problems/infix-to-postfix/1)                              | Medium     | Operator Precedence + Stack         |
+| 09  | Infix to Prefix Conversion                | [📄 Code](stack%20%26%20queue/infix_to_prefix_convertion.cpp)                  | —                                                                                         | [🔗 GFG](https://www.geeksforgeeks.org/problems/infix-to-prefix-conversion/1)                    | Medium     | Operator Precedence + Reverse Scan  |
+| 10  | Postfix to Infix Conversion               | [📄 Code](stack%20%26%20queue/postfix_to_infix.cpp)                            | —                                                                                         | [🔗 GFG](https://www.geeksforgeeks.org/problems/postfix-to-infix-conversion/1)                  | Medium     | Expression Stack                    |
+| 11  | Postfix to Prefix Conversion               | [📄 Code](stack%20%26%20queue/postfix_to_prefix.cpp)                           | —                                                                                         | [🔗 GFG](https://www.geeksforgeeks.org/problems/postfix-to-prefix-conversion/1)                 | Medium     | Expression Stack                    |
+| 12  | Prefix to Infix Conversion                 | [📄 Code](stack%20%26%20queue/prefix_to_infix.cpp)                             | —                                                                                         | [🔗 GFG](https://www.geeksforgeeks.org/problems/prefix-to-infix-conversion/1)                   | Medium     | Reverse Expression Stack            |
+| 13  | Prefix to Postfix Conversion               | [📄 Code](stack%20%26%20queue/prefix_to_postfix.cpp)                           | —                                                                                         | [🔗 GFG](https://www.geeksforgeeks.org/problems/prefix-to-postfix-conversion/1)                 | Medium     | Reverse Expression Stack            |
+| 14  | Min Stack                                 | [📄 Code](stack%20%26%20queue/min_stack.cpp)                                   | [🔗 LC 155](https://leetcode.com/problems/min-stack/)                                   | —                                                                                                 | Medium     | Auxiliary Minimum Stack             |
+| 15  | LRU Cache                                 | [📄 Code](stack%20%26%20queue/lru_cache.cpp)                                   | [🔗 LC 146](https://leetcode.com/problems/lru-cache/)                                   | —                                                                                                 | Medium     | Doubly Linked List + HashMap        |
+| 16  | LFU Cache                                 | [📄 Code](stack%20%26%20queue/lfu_cache.cpp)                                   | [🔗 LC 460](https://leetcode.com/problems/lfu-cache/)                                   | —                                                                                                 | Hard       | Frequency Buckets + HashMap         |
+| 17  | Asteroid Collision                        | [📄 Code](stack%20%26%20queue/asteroid_collision.cpp)                          | [🔗 LC 735](https://leetcode.com/problems/asteroid-collision/)                           | —                                                                                                 | Medium     | Stack Simulation                    |
+| 18  | Next Greater Element I                    | [📄 Code](stack%20%26%20queue/next_greater_element_I.cpp)                     | [🔗 LC 496](https://leetcode.com/problems/next-greater-element-i/)                       | —                                                                                                 | Easy       | Monotonic Stack                     |
+| 19  | Next Greater Element II                   | [📄 Code](stack%20%26%20queue/next_greater_element_II.cpp)                    | [🔗 LC 503](https://leetcode.com/problems/next-greater-element-ii/)                      | —                                                                                                 | Medium     | Circular Monotonic Stack            |
+| 20  | Online Stock Span                         | [📄 Code](stack%20%26%20queue/online_stock_span.cpp)                           | [🔗 LC 901](https://leetcode.com/problems/online-stock-span/)                           | —                                                                                                 | Medium     | Monotonic Decreasing Stack          |
+| 21  | Largest Rectangle in Histogram            | [📄 Code](stack%20%26%20queue/largest_rectangle_in_histogram.cpp)              | [🔗 LC 84](https://leetcode.com/problems/largest-rectangle-in-histogram/)                | —                                                                                                 | Hard       | Monotonic Stack                     |
+| 22  | Maximal Rectangle                         | [📄 Code](stack%20%26%20queue/maximal_rectangle.cpp)                           | [🔗 LC 85](https://leetcode.com/problems/maximal-rectangle/)                            | —                                                                                                 | Hard       | Histogram + Monotonic Stack         |
+| 23  | Sliding Window Maximum                    | [📄 Code](stack%20%26%20queue/sliding_window_maximum.cpp)                      | [🔗 LC 239](https://leetcode.com/problems/sliding-window-maximum/)                      | —                                                                                                 | Hard       | Deque / Monotonic Queue             |
+| 24  | Remove K Digits                           | [📄 Code](stack%20%26%20queue/remove_k_digits.cpp)                             | [🔗 LC 402](https://leetcode.com/problems/remove-k-digits/)                             | —                                                                                                 | Medium     | Monotonic Stack                     |
+| 25  | Sum of Subarray Minimums                  | [📄 Code](stack%20%26%20queue/sum_of_subarray_minimums.cpp)                    | [🔗 LC 907](https://leetcode.com/problems/sum-of-subarray-minimums/)                    | —                                                                                                 | Hard       | Monotonic Stack + Contributions     |
+| 26  | Sum of Subarray Ranges                    | [📄 Code](stack%20%26%20queue/sum_of_subarray_ranges.cpp)                      | [🔗 LC 2104](https://leetcode.com/problems/sum-of-subarray-ranges/)                     | —                                                                                                 | Medium     | Monotonic Stack + Min/Max           |
+| 27  | Students Unable to Eat Lunch              | [📄 Code](stack%20%26%20queue/students_unable_to_eat_lunch.cpp)                | [🔗 LC 1700](https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/)     | —                                                                                                 | Easy       | Queue + Counting                    |
+| 28  | Celebrity Problem                         | [📄 Code](stack%20%26%20queue/celebrity_problem.cpp)                           | —                                                                                         | [🔗 GFG](https://www.geeksforgeeks.org/problems/the-celebrity-problem/1)                         | Medium     | Stack / Two-Pointer Elimination     |
 
 ---
 
@@ -404,6 +418,23 @@ _More problems being added regularly..._
 </details>
 
 <details>
+<summary><b>📌 Stack & Queue (Click to expand)</b></summary>
+
+| Pattern                         | Problems Using It                                      |
+| ------------------------------- | ------------------------------------------------------ |
+| Stack Matching                  | Valid Parentheses                                      |
+| Expression Conversion           | Infix/Postfix/Prefix conversions                       |
+| Monotonic Stack                 | Next Greater Elements, Remove K Digits, Histogram      |
+| Monotonic Deque                 | Sliding Window Maximum                                 |
+| Histogram Decomposition         | Largest Rectangle, Maximal Rectangle                   |
+| Stack Simulation                | Asteroid Collision, Queue/Stack implementations        |
+| Auxiliary Minimum Stack         | Min Stack                                              |
+| Cache with Linked Structures    | LRU Cache, LFU Cache                                   |
+| Subarray Contribution           | Sum of Subarray Minimums, Sum of Subarray Ranges       |
+
+</details>
+
+<details>
 <summary><b>📌 Binary Trees (Click to expand)</b></summary>
 
 | Pattern                         | Problems Using It                                      |
@@ -451,10 +482,10 @@ Each file contains:
 ✅ Phase 3 — Strings         (13 problems)  — COMPLETE
 ✅ Phase 4 — Linked Lists    (22 problems)  — COMPLETE
 🔄 Phase 5 — Recursion       (20 problems)  — IN PROGRESS
-🔄 Phase 6 — Stack & Queue   (20 problems)  — IN PROGRESS
+✅ Phase 6 — Stack & Queue   (28 problems)  — COMPLETE
 ⏳ Phase 7 — Greedy          (15+ problems)
-🔄 Phase 8 — Binary Trees    (30 problems)  — IN PROGRESS
-⏳ Phase 9 — BST             (20+ problems)
+✅ Phase 8 — Binary Trees    (29 problems)  — COMPLETE
+🔄 Phase 9 — Binary Search Trees (20 problems) — IN PROGRESS
 ⏳ Phase 10 — Heaps          (15+ problems)
 ⏳ Phase 11 — Graphs         (40+ problems)
 ⏳ Phase 12 — Dynamic Prog.  (50+ problems)
@@ -476,7 +507,7 @@ Each file contains:
 
 ## 💡 Tips for Fellow DSA Learners
 
-> These are lessons learned while solving 141 problems across multiple DSA topics.
+> These are lessons learned while solving 161 problems across multiple DSA topics.
 
 1. **Never skip Brute Force.** It builds intuition. Jumping to optimal directly without understanding brute force is a trap.
 
